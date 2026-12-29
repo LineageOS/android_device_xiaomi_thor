@@ -1162,6 +1162,7 @@ vendor/etc/thermal-sptm.conf
 vendor/etc/thermal-tgame.conf
 vendor/etc/thermal-video.conf
 vendor/etc/thermal-videochat.conf
+vendor/etc/thermald-devices.conf
 
 # Time-of-flight sensor
 vendor/etc/init/init.vl53l5.rc
